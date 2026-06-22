@@ -54,8 +54,6 @@ OPENAI_API_KEY=your_key_here
 OPENAI_MODEL=gpt-4o-mini
 ```
 
-`.env` is gitignored. **Never commit your real API key.**
-
 ---
 
 ## How to run
