@@ -1,0 +1,18 @@
+{
+  "name": "freshperp-radar",
+  "version": "0.1.0-beta",
+  "description": "BETA CLI to scan new USDT linear perps on Bybit, OKX, and Binance with educational LLM readouts",
+  "type": "module",
+  "bin": {
+    "new-perps": "./new-listings.js"
+  },
+  "scripts": {
+    "start": "node new-listings.js",
+    "list": "node new-listings.js"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^7.5.1",
+    "axios": "^1.10.0",
+    "dotenv": "^16.5.0"
+  }
+}
